@@ -12,6 +12,14 @@ Dates on version headings are when those versions first appeared in
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.59.18] - 2026-11-19
+
+### Changed
+
+- Target Node.js 26 LTS (`engines.node: "26"`), updating `@types/node` to
+  `26.6.6` and `@sveltejs/adapter-vercel` to `7.0.5` for `nodejs26.x`
+  deployment support.
+
 ## [2.59.17] - 2026-10-24
 
 ### Fixed
