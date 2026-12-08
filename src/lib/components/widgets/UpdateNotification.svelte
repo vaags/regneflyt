@@ -117,9 +117,9 @@
 		data-sticky-nav-clearance="true"
 		class="update-notification"
 	>
-		<span data-testid="update-notification-message"
-			>{update_available({}, { locale })}</span
-		>
+		<span data-testid="update-notification-message">
+			{update_available({}, { locale })}
+		</span>
 		<button
 			type="button"
 			data-testid="btn-update-notification-update"

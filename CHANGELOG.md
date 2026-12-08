@@ -12,6 +12,22 @@ Dates on version headings are when those versions first appeared in
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.59.19] - 2026-12-08
+
+### Changed
+
+- Upgrade `@inlang/paraglide-js` to `3.5.0` while preserving the existing
+  `message-modules` output configuration.
+- Refresh compatible runtime, framework, build, lint, formatting, and test
+  dependencies, retaining TypeScript `6.0.3` (pending `typescript-eslint` and
+  `svelte-check` TypeScript 7 support) and `@vercel/analytics` `2.3.0-canary`.
+
+### Security
+
+- Upgrade `@sveltejs/kit` to `3.5.2` and refresh tooling dependencies to resolve
+  15 of 18 npm audit advisories (including direct SvelteKit advisories and
+  transitive `cross-spawn`, `ws`, `zod`, and `fast-uri` issues).
+
 ## [2.59.18] - 2026-11-19
 
 ### Changed

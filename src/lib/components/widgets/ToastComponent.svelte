@@ -77,8 +77,10 @@
 				data-testid="btn-toast-dismiss"
 				class="dismiss focus-indicator expanded-hit-area"
 				aria-label={button_close()}
-				onclick={dismiss}>&times;</button
+				onclick={dismiss}
 			>
+				&times;
+			</button>
 		</div>
 	</div>
 </div>

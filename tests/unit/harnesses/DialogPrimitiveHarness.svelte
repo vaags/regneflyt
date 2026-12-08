@@ -8,9 +8,9 @@
 	const onConfirm = () => {}
 </script>
 
-<button type="button" data-testid="dialog-open" onclick={() => dialog.open()}
-	>Open</button
->
+<button type="button" data-testid="dialog-open" onclick={() => dialog.open()}>
+	Open
+</button>
 
 <DialogComponent
 	bind:this={dialog}

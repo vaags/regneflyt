@@ -39,11 +39,9 @@
 		data-interactive={interactive || undefined}
 	>
 		{display}
-		<span class="visually-hidden"
-			>{showHiddenValue
-				? sr_show_original_value()
-				: sr_show_hidden_value()}</span
-		>
+		<span class="visually-hidden">
+			{showHiddenValue ? sr_show_original_value() : sr_show_hidden_value()}
+		</span>
 	</button>
 {:else}
 	<span class="static">{value}</span>

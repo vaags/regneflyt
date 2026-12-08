@@ -35,8 +35,10 @@
 	     but bug reports need it and hiding it puts that out of reach. -->
 	<p class="status">
 		<span class="visually-hidden">{error_status_label()}: </span><span
-			data-testid="error-status">{page.status}</span
+			data-testid="error-status"
 		>
+			{page.status}
+		</span>
 	</p>
 	<div class="actions">
 		{#if !isNotFound}

@@ -217,9 +217,9 @@
 			</div>
 		{:else}
 			<!-- An empty state, not a problem, so it must not interrupt. -->
-			<AlertComponent color="yellow" announce={false}
-				>{alert_no_completed()}</AlertComponent
-			>
+			<AlertComponent color="yellow" announce={false}>
+				{alert_no_completed()}
+			</AlertComponent>
 		{/if}
 	</PanelComponent>
 

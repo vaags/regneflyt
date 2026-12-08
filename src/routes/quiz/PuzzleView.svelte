@@ -393,9 +393,9 @@
 				<span class="equation" data-hidden={!puzzleReady || undefined}>
 					{#each puzzle.parts as part, i (i)}
 						{#if puzzle.unknownPartIndex === i}
-							<label for="puzzle-answer" class="visually-hidden"
-								>{label_answer()}</label
-							>
+							<label for="puzzle-answer" class="visually-hidden">
+								{label_answer()}
+							</label>
 							<input
 								id="puzzle-answer"
 								bind:this={answerInput}
@@ -475,8 +475,9 @@
 							color="blue"
 							testId="btn-complete-quiz"
 							onclick={() => completeDialog?.open()}
-							>{button_finish()}</ButtonComponent
 						>
+							{button_finish()}
+						</ButtonComponent>
 					{/if}
 				</div>
 				<div>

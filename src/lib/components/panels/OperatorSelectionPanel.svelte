@@ -50,9 +50,9 @@
 		>
 			<!-- role="radiogroup" is required for aria-invalid, and discards the
 			     implicit legend naming, so name it back. -->
-			<legend id="operator-selection-legend" class="visually-hidden"
-				>{heading_select_operator()}</legend
-			>
+			<legend id="operator-selection-legend" class="visually-hidden">
+				{heading_select_operator()}
+			</legend>
 			{#each operatorOptions as operator (operator)}
 				<label class="option">
 					<input

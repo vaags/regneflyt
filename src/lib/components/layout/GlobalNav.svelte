@@ -274,8 +274,9 @@
 					onclick={onNavigateSettings}
 					class="button focus-indicator"
 				>
-					<span class="visually-hidden">{heading_settings({}, { locale })}</span
-					>
+					<span class="visually-hidden">
+						{heading_settings({}, { locale })}
+					</span>
 					<svg
 						xmlns="http://www.w3.org/2000/svg"
 						width="24"

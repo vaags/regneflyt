@@ -47,16 +47,16 @@
 		<div class="preview-metadata">
 			<span class="metric">
 				<span>{dev_label_skill()}</span>
-				<span class="metric-value"
-					>{Math.round(skillByOperator[puzzle.operator])}</span
-				>
+				<span class="metric-value">
+					{Math.round(skillByOperator[puzzle.operator])}
+				</span>
 				<span>%</span>
 			</span>
 			<span class="metric">
 				<span>{dev_label_difficulty()}</span>
-				<span class="metric-value"
-					>{getPuzzleDifficulty(puzzle.operator, puzzle.parts)}</span
-				>
+				<span class="metric-value">
+					{getPuzzleDifficulty(puzzle.operator, puzzle.parts)}
+				</span>
 			</span>
 		</div>
 	{/if}
@@ -75,8 +75,10 @@
 				<AlertComponent
 					color="yellow"
 					announce={false}
-					testId="quiz-preview-error">{alert_cannot_preview()}</AlertComponent
+					testId="quiz-preview-error"
 				>
+					{alert_cannot_preview()}
+				</AlertComponent>
 			</div>
 		{:else if puzzle}
 			<div class="preview">
@@ -103,16 +105,18 @@
 							title={dev_simulate_correct()}
 							ariaLabel={dev_simulate_correct()}
 							onclick={() => onSimulatePuzzlePreview('correct')}
-							>✓</ButtonComponent
 						>
+							✓
+						</ButtonComponent>
 						<ButtonComponent
 							color="red"
 							size="small"
 							title={dev_simulate_incorrect()}
 							ariaLabel={dev_simulate_incorrect()}
 							onclick={() => onSimulatePuzzlePreview('incorrect')}
-							>✗</ButtonComponent
 						>
+							✗
+						</ButtonComponent>
 					{/if}
 				</div>
 			</div>

@@ -44,8 +44,10 @@
 					type="button"
 					class="dismiss focus-indicator expanded-hit-area"
 					aria-label={button_close()}
-					onclick={() => (visible = false)}>&times;</button
+					onclick={() => (visible = false)}
 				>
+					&times;
+				</button>
 			{/if}
 		</div>
 	</div>

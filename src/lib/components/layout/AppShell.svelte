@@ -64,8 +64,10 @@
 				data-testid="btn-storage-write-alert-close"
 				class="close focus-indicator expanded-hit-area"
 				aria-label={button_close({}, { locale })}
-				onclick={() => storageWriteError.set(false)}>×</button
+				onclick={() => storageWriteError.set(false)}
 			>
+				×
+			</button>
 		</div>
 	{/if}
 

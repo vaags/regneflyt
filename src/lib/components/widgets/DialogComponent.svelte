@@ -181,11 +181,13 @@
 					size="small"
 					color={confirmColor}
 					onclick={handleConfirm}
-					testId={confirmTestId}>{button_yes({}, { locale })}</ButtonComponent
+					testId={confirmTestId}
 				>
-				<ButtonComponent size="small" onclick={close} testId={dismissTestId}
-					>{button_no({}, { locale })}</ButtonComponent
-				>
+					{button_yes({}, { locale })}
+				</ButtonComponent>
+				<ButtonComponent size="small" onclick={close} testId={dismissTestId}>
+					{button_no({}, { locale })}
+				</ButtonComponent>
 			</div>
 		{/if}
 	</div>
