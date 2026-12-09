@@ -3,6 +3,7 @@ import eslintConfigPrettier from 'eslint-config-prettier/flat'
 import sveltePlugin from 'eslint-plugin-svelte'
 import playwrightPlugin from 'eslint-plugin-playwright'
 import eslintCommentsPlugin from '@eslint-community/eslint-plugin-eslint-comments'
+import paraglidePlugin from '@inlang/paraglide-js/eslint'
 
 const ecmaVersion = 'latest'
 
@@ -357,6 +358,17 @@ export default [
 					patterns: storesRestrictedImportPatterns
 				}
 			]
+		}
+	},
+	{
+		// Prevent dynamic message catalog access (e.g. m[key]) from defeating
+		// Paraglide tree-shaking in production bundles.
+		files: ['src/**/*.ts', 'src/**/*.svelte'],
+		plugins: {
+			paraglide: paraglidePlugin
+		},
+		rules: {
+			'paraglide/no-dynamic-message-access': 'error'
 		}
 	},
 	{

@@ -12,6 +12,15 @@ Dates on version headings are when those versions first appeared in
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.59.20] - 2026-12-09
+
+### Changed
+
+- Align Paraglide client locale cookie attributes (`cookieSameSite: 'lax'`,
+  `cookieSecure: 'auto'`) with the server hook, and enable the
+  `paraglide/no-dynamic-message-access` ESLint rule to guard message
+  tree-shaking.
+
 ## [2.59.19] - 2026-12-08
 
 ### Changed
